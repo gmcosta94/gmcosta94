@@ -1,5 +1,7 @@
 # Gabriel Costa
 
+**English** | [Português](https://github.com/gmcosta94/gmcosta94/blob/main/README.pt-BR.md)
+
 **Analytics Engineer · Power BI & Microsoft Fabric** · Rio de Janeiro, working remotely with US teams
 
 I own the path from raw data to decision: the data foundation, the metrics layer that makes numbers trustworthy, and the reports people actually use. The ask is almost always a dashboard; the real problem is usually upstream, in a missing business rule or two systems that disagree.
