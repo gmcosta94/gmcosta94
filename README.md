@@ -1,56 +1,101 @@
-🇧🇷
+# Gabriel Costa
 
-👋 Olá! Bem vindo(a) ao meu espaço.
+**Analytics Engineer · Power BI & Microsoft Fabric** · Rio de Janeiro, working remotely with US teams
 
-Meu nome é Gabriel e atualmente trabalho como um Analista de Dados e de Inteligência de Negócios.
+I own the path from raw data to decision: the data foundation, the metrics layer that makes numbers trustworthy, and the reports people actually use. The ask is almost always a dashboard; the real problem is usually upstream, in a missing business rule or two systems that disagree.
 
-Ao longo da minha vida profissional, estive envolvido em várias atividades na área de dados: extração, transformação, organização e análise, bem como na criação de vários tipos de dashboards e relatórios.
+[Portfolio](https://gmcosta94.github.io) · [LinkedIn](https://www.linkedin.com/in/gabriel-miranda-costa/?locale=en_US) · [CV](https://gmcosta94.github.io/Gabriel_Costa_CV.pdf) · [gm.costa94@gmail.com](mailto:gm.costa94@gmail.com)
 
-Aqui é onde publico parte do meu trabalho em tudo isso.
+---
 
-Uma das minhas especialidades é o Power BI, e eu também criei um [Portfólio com alguns dos dashboards que desenvolvi.](https://app.powerbi.com/view?r=eyJrIjoiZWQzZGU0NzktMDU5Zi00NGU2LTg4NTEtNDRiOGY5ZGY1N2QzIiwidCI6IjQ2N2U1YWM1LWQ4OTYtNDc4Ni05YTYyLWViZjdjMGFmYTMyOCJ9)
+### How I see the work
 
-Também tive 2 anos de experiência usando o Tableau.
+```
+ Sources  ──▶  Foundation  ──▶  Model  ──▶  Report
+ apps, APIs,   warehouse and    one          dashboards built
+ event logs,   lakehouse        definition   around the decision
+ spreadsheets  layers, quality  per metric   they support
+                                  │
+                                  └──▶  AI agents and ML read the same model
+```
 
-Aqui no Github ficarão meus projetos envolvendo análise de dados em Python e Ciência de Dados, [neste repositório](https://github.com/gmcosta94/data_science).
+The semantic model is the contract: people, agents and models should all get the same answer to the same question. Most of my work is making that contract right, then designing the report on top of it.
 
-Também estou criando um repositório onde coloco alguns dos trabalhos que fiz em SQL.
+---
 
-Criei um [pequeno espaço no Medium](https://medium.com/@gm.costa94) para compartilhar alguns textos sobre meu trabalho, o mercado de dados no geral e mais.
+### Projects on GitHub
 
-Meu CV pode ser encontrado [aqui.](https://drive.google.com/file/d/1h0TItWDYlrnMY3VuKLBSGtlOyzf0CQba/view?usp=drive_link)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gmcosta94/hub-financeiro-public">
+        <img src="https://raw.githubusercontent.com/gmcosta94/hub-financeiro-public/main/docs/imagens/paineis-computador.png" alt="Personal Finance Hub dashboards">
+      </a>
+      <br><b><a href="https://github.com/gmcosta94/hub-financeiro-public">Personal Finance Hub</a></b>
+      <br>Replaced two long-lived household spreadsheets. Budget vs. actual, savings goals projected with the CDI rate, and an investment portfolio with IRR. Every business rule lives in Postgres: 30 tables, 64 functions, row-level security, and a migration that refused to load if any monthly total diverged from the spreadsheet.
+      <br><sub>Postgres · Supabase · React · TypeScript · Central Bank open data</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gmcosta94/hub-produtividade-public">
+        <img src="https://raw.githubusercontent.com/gmcosta94/hub-produtividade-public/main/docs/imagens/plano-semana.png" alt="Productivity Hub weekly plan">
+      </a>
+      <br><b><a href="https://github.com/gmcosta94/hub-produtividade-public">Productivity Hub</a></b>
+      <br>Planning and habits system where the database enforces the limits. One semantic layer feeds both the screens and a Claude-powered assistant that reads everything, proposes changes and never executes them: structured outputs, strict-schema tools, every quoted number checked against the data.
+      <br><sub>Postgres · Supabase · React · Claude API · Deno</sub>
+    </td>
+  </tr>
+</table>
 
-E sinta-se à vontade para me contactar em gm.costa94@gmail.com
+**In progress: [Observatório de Escolas](https://github.com/gmcosta94/observatorio-escolas).** An end-to-end Microsoft Fabric project on public Brazilian education data: lakehouse, star schema in the Warehouse, a Direct Lake semantic model versioned in TMDL, a report, and a Fabric data agent measured before and after preparing the model for AI. The question it answers: which schools deliver more learning than their socioeconomic context predicts?
 
--------------------------------------------------------------------------------------------
+---
 
-🇺🇸
+### Client work
 
-👋 Hello! Welcome to my space
+Public Power BI reports built for [Todos Pela Educação](https://todospelaeducacao.org.br), one of Brazil's leading education-policy organizations. Click to open them live.
 
- My name is Gabriel and I currently work as a Business Inteligence Developer and Data Analyst.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://app.powerbi.com/view?r=eyJrIjoiYWE4ODdmMTEtNWRhNS00ZDQ4LWI0ZmQtODExNjM4OWQ0YzhhIiwidCI6Ijk4Y2M4MTE3LTY5NDItNGZjMy1iMmFlLTMzZmRlMmJmM2IyMiJ9"><img src="https://raw.githubusercontent.com/gmcosta94/gmcosta94.github.io/main/img/coalizao-municipios.jpg" alt="Municipalities Coalition report"></a>
+      <br><b>Municipalities Coalition</b>
+      <br><sub>27 institutions across about 2,100 municipalities: who works where, on which themes.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://app.powerbi.com/view?r=eyJrIjoiMTk1MjVkNGYtZWM0Yy00OTFjLTgzZTEtNGMwMTVmNjAyNWFkIiwidCI6Ijk4Y2M4MTE3LTY5NDItNGZjMy1iMmFlLTMzZmRlMmJmM2IyMiJ9"><img src="https://raw.githubusercontent.com/gmcosta94/gmcosta94.github.io/main/img/atores-politicos.jpg" alt="Political Actors Matrix report"></a>
+      <br><b>Political Actors Matrix</b>
+      <br><sub>270 officials scored on influence, decision power and support, to prioritize advocacy.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://app.powerbi.com/view?r=eyJrIjoiY2NlNDliZTUtMTlhNy00ZGI3LWI1ZTQtNDhkOTljNTUxNjQyIiwidCI6Ijk4Y2M4MTE3LTY5NDItNGZjMy1iMmFlLTMzZmRlMmJmM2IyMiJ9"><img src="https://raw.githubusercontent.com/gmcosta94/gmcosta94.github.io/main/img/educacao-ja.jpg" alt="Educação Já monitoring report"></a>
+      <br><b>Educação Já monitoring</b>
+      <br><sub>How a national education agenda progresses, theme by theme, month by month.</sub>
+    </td>
+  </tr>
+</table>
 
-During my professional experiece I've been involved in many activities involing Data: extracting, transforming, combining, analyzing and creating various types of dashboards and reports.
+Engineering work on confidential data, described on the [portfolio](https://gmcosta94.github.io/#engineering):
 
-Here I can publish part of my work in all of this.
+- **RealPlus, NYC real estate:** the analytics layer of the company's first data warehouse on Azure SQL (medallion architecture, 11M+ listings, 14M+ user events) and ownership of the metrics layer.
+- **Rio Grande do Sul State Government:** a tool-agnostic semantic layer with 121 governed indicator definitions shared by 11 state departments.
+- **NEES, Federal University of Alagoas:** nationwide education-policy reporting over 190M+ attendance records on Redshift, with RLS and dev → prod deployment pipelines.
+- **Homer, Brazilian proptech:** first data hire, later data team lead; built the company's first lakehouse on Azure Databricks.
 
-One of my specialities is Power BI, and I've also created a [Portfolio with some dashboards I developed.](https://app.powerbi.com/view?r=eyJrIjoiZWQzZGU0NzktMDU5Zi00NGU2LTg4NTEtNDRiOGY5ZGY1N2QzIiwidCI6IjQ2N2U1YWM1LWQ4OTYtNDc4Ni05YTYyLWViZjdjMGFmYTMyOCJ9)
+---
 
-I also have 2 years of solid experience using Tableau.  
+### How I build
 
-Here on Github is where I'm putting my projects envolving Data Analysis with Python and Data Science, [on this repository](https://github.com/gmcosta94/data_science).
+- **Decisions before code.** A brief and written decisions come first, and they change when the decision changes.
+- **Rules where they can't be bypassed.** Business logic in the database or the semantic model, not scattered across screens and reports.
+- **AI as a pair, not an author.** I work with [Claude Code](https://claude.com/claude-code): I define the product, the rules and the order, and review what goes in.
+- **Personal and client data stay out of the repo.** Public showcases use fictional data.
 
-I'm also creating a repository where I'll put some of the work I've made on SQL.
+### Stack
 
-There's also a [litte space I created on Medium](https://medium.com/@gm.costa94) to share some texts about my work, the Data market at all and more
+**Data:** SQL (SQL Server / Azure SQL, PostgreSQL, Redshift, ClickHouse, MySQL) · Microsoft Fabric · Azure Databricks · Python (pandas)
+**BI:** Power BI (DAX, Power Query, semantic modeling, deployment pipelines) · Tableau
+**App and AI:** TypeScript · React · Supabase · Claude API · Git
 
-📫 My CV can be found [here.](https://drive.google.com/file/d/1A8wl7AqcXHU-hHTF7FueJsGYbmsmBVuw/view?usp=drive_link)
+---
 
-Also feel free to reach me on gm.costa94@gmail.com
-
-
-
-<!---
-gmcosta94/gmcosta94 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<sub>Open to remote Analytics Engineer and Power BI / Microsoft Fabric roles with US and European teams. Full overlap with US Eastern and Central hours.</sub>
