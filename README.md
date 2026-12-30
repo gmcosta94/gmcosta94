@@ -99,7 +99,9 @@ Both are the semantic-model argument at household scale: the rule is written onc
     <td valign="top">
       <b>Side quest: <a href="https://github.com/gmcosta94/blotts-public">Blotts</a></b>
       <br>A reading log that looks like a bookcase. Every spine is drawn from the data: color is the genre, shape is the format, lettering follows the author. It is practice for the other end of the job, turning a plain table into something people want to open.
-      <br><sub>Vanilla JavaScript in a single file · Claude artifact</sub>
+      <br><br><b>And another: <a href="https://github.com/gmcosta94/toca-public">Toca</a></b>
+      <br>Chores, shopping and reminders for a home of two. The next date counts from the day the chore was done, not from a fixed calendar.
+      <br><sub>Both: vanilla JavaScript in a single file · Claude artifact</sub>
     </td>
   </tr>
 </table>

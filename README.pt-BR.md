@@ -100,7 +100,9 @@ Os dois são o argumento do modelo semântico em escala doméstica: a regra é e
     <td valign="top">
       <b>Side quest: <a href="https://github.com/gmcosta94/blotts-public/blob/main/README.pt-BR.md">Blotts</a></b>
       <br>Um registro de leituras com cara de estante. Cada lombada é desenhada a partir dos dados: a cor é o gênero, a forma é o formato, o letreiro acompanha o autor. É treino para a outra ponta do trabalho: transformar uma tabela comum em algo que dá vontade de abrir.
-      <br><sub>JavaScript puro em um arquivo só · artifact do Claude</sub>
+      <br><br><b>E mais um: <a href="https://github.com/gmcosta94/toca-public/blob/main/README.pt-BR.md">Toca</a></b>
+      <br>Tarefas, compras e lembretes de uma casa para dois. A próxima data conta do dia em que a tarefa foi feita, não de um calendário fixo.
+      <br><sub>Os dois: JavaScript puro em um arquivo só · artifact do Claude</sub>
     </td>
   </tr>
 </table>
