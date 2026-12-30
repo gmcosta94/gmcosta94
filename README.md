@@ -25,33 +25,6 @@ The semantic model is the contract: people, agents and models should all get the
 
 ---
 
-### Projects on GitHub
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gmcosta94/hub-financeiro-public">
-        <img src="https://raw.githubusercontent.com/gmcosta94/hub-financeiro-public/main/docs/imagens/paineis-computador.png" alt="Personal Finance Hub dashboards">
-      </a>
-      <br><b><a href="https://github.com/gmcosta94/hub-financeiro-public">Personal Finance Hub</a></b>
-      <br>Replaced two long-lived household spreadsheets. Budget vs. actual, savings goals projected with the CDI rate, and an investment portfolio with IRR. Every business rule lives in Postgres: 30 tables, 64 functions, row-level security, and a migration that refused to load if any monthly total diverged from the spreadsheet.
-      <br><sub>Postgres · Supabase · React · TypeScript · Central Bank open data</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gmcosta94/hub-produtividade-public">
-        <img src="https://raw.githubusercontent.com/gmcosta94/hub-produtividade-public/main/docs/imagens/plano-semana.png" alt="Productivity Hub weekly plan">
-      </a>
-      <br><b><a href="https://github.com/gmcosta94/hub-produtividade-public">Productivity Hub</a></b>
-      <br>Planning and habits system where the database enforces the limits. One semantic layer feeds both the screens and a Claude-powered assistant that reads everything, proposes changes and never executes them: structured outputs, strict-schema tools, every quoted number checked against the data.
-      <br><sub>Postgres · Supabase · React · Claude API · Deno</sub>
-    </td>
-  </tr>
-</table>
-
-**In progress: [Observatório de Escolas](https://github.com/gmcosta94/observatorio-escolas).** An end-to-end Microsoft Fabric project on public Brazilian education data: lakehouse, star schema in the Warehouse, a Direct Lake semantic model versioned in TMDL, a report, and a Fabric data agent measured before and after preparing the model for AI. The question it answers: which schools deliver more learning than their socioeconomic context predicts?
-
----
-
 ### Client work
 
 Public Power BI reports built for [Todos Pela Educação](https://todospelaeducacao.org.br), one of Brazil's leading education-policy organizations. Click to open them live.
@@ -82,6 +55,54 @@ Engineering work on confidential data, described on the [portfolio](https://gmco
 - **Rio Grande do Sul State Government:** a tool-agnostic semantic layer with 121 governed indicator definitions shared by 11 state departments.
 - **NEES, Federal University of Alagoas:** nationwide education-policy reporting over 190M+ attendance records on Redshift, with RLS and dev → prod deployment pipelines.
 - **Homer, Brazilian proptech:** first data hire, later data team lead; built the company's first lakehouse on Azure Databricks.
+
+---
+
+### In progress
+
+**[Observatório de Escolas](https://github.com/gmcosta94/observatorio-escolas).** An end-to-end Microsoft Fabric project on public Brazilian education data: lakehouse, star schema in the Warehouse, a Direct Lake semantic model versioned in TMDL, a report, and a Fabric data agent measured before and after preparing the model for AI. The question it answers: which schools deliver more learning than their socioeconomic context predicts?
+
+---
+
+### Tools I build for myself
+
+Apps I use at home, with no client and no deadline. They follow the same rules as the day job: one definition per number, values derived instead of typed, and screens designed around the question they answer. The public versions use made-up data.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gmcosta94/hub-financeiro-public">
+        <img src="https://raw.githubusercontent.com/gmcosta94/hub-financeiro-public/main/docs/imagens/paineis-computador.png" alt="Galeão dashboards: net worth, goals and budget versus actual">
+      </a>
+      <br><b><a href="https://github.com/gmcosta94/hub-financeiro-public">Galeão, household finances</a></b>
+      <br>Replaced two long-lived spreadsheets: budget vs. actual, savings goals projected with the CDI rate, and an investment portfolio with IRR. The rules live in 31 Postgres tables and 80+ functions, and the history only loaded once every monthly total matched the spreadsheet.
+      <br><sub>Postgres · Supabase · React · TypeScript · Central Bank open data</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gmcosta94/hub-produtividade-public">
+        <img src="https://raw.githubusercontent.com/gmcosta94/hub-produtividade-public/main/docs/imagens/hoje-computador.png" alt="Munin's Today screen: the one thing, time blocks and habits">
+      </a>
+      <br><b><a href="https://github.com/gmcosta94/hub-produtividade-public">Munin, planning and habits</a></b>
+      <br>Keeps the whole map but limits what can be in play at once: past a limit, the database refuses or warns. Its assistant, Huginn, reads everything and only proposes: nothing changes until I accept, and every number it quotes in the weekly review is checked against the data.
+      <br><sub>Postgres · Supabase · React · Claude API · Deno</sub>
+    </td>
+  </tr>
+</table>
+
+Both are the semantic-model argument at household scale: the rule is written once, in the database, and every screen reads it from there. In Munin, the AI assistant reads the same views.
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="https://github.com/gmcosta94/blotts-public"><img src="https://raw.githubusercontent.com/gmcosta94/blotts-public/main/docs/imagens/estante.png" alt="Blotts bookcase: each book is a spine drawn from its data"></a>
+    </td>
+    <td valign="top">
+      <b>Side quest: <a href="https://github.com/gmcosta94/blotts-public">Blotts</a></b>
+      <br>A reading log that looks like a bookcase. Every spine is drawn from the data: color is the genre, shape is the format, lettering follows the author. It is practice for the other end of the job, turning a plain table into something people want to open.
+      <br><sub>Vanilla JavaScript in a single file · Claude artifact</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

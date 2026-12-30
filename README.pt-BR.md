@@ -26,33 +26,6 @@ O modelo semântico é o contrato: pessoas, agentes e modelos devem receber a me
 
 ---
 
-### Projetos no GitHub
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gmcosta94/hub-financeiro-public/blob/main/README.pt-BR.md">
-        <img src="https://raw.githubusercontent.com/gmcosta94/hub-financeiro-public/main/docs/imagens/paineis-computador.png" alt="Painéis do Hub Financeiro">
-      </a>
-      <br><b><a href="https://github.com/gmcosta94/hub-financeiro-public/blob/main/README.pt-BR.md">Hub Financeiro</a></b>
-      <br>Substituiu duas planilhas domésticas de longa data. Orçado vs. realizado, metas de poupança projetadas com o CDI e uma carteira de investimentos com TIR. Toda regra de negócio vive no Postgres: 30 tabelas, 64 funções, row-level security e uma migração que se recusava a carregar se qualquer total mensal divergisse da planilha.
-      <br><sub>Postgres · Supabase · React · TypeScript · dados abertos do Banco Central</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gmcosta94/hub-produtividade-public/blob/main/README.pt-BR.md">
-        <img src="https://raw.githubusercontent.com/gmcosta94/hub-produtividade-public/main/docs/imagens/plano-semana.png" alt="Plano da semana do Hub de Produtividade">
-      </a>
-      <br><b><a href="https://github.com/gmcosta94/hub-produtividade-public/blob/main/README.pt-BR.md">Hub de Produtividade</a></b>
-      <br>Sistema de planejamento e hábitos em que o banco de dados impõe os limites. Uma única camada semântica alimenta as telas e um assistente com a API do Claude, que lê tudo, propõe mudanças e nunca as executa: saídas estruturadas, ferramentas com schema estrito e todo número citado conferido contra os dados.
-      <br><sub>Postgres · Supabase · React · API do Claude · Deno</sub>
-    </td>
-  </tr>
-</table>
-
-**Em construção: [Observatório de Escolas](https://github.com/gmcosta94/observatorio-escolas/blob/dev/README.pt-BR.md).** Um projeto de ponta a ponta no Microsoft Fabric com dados públicos da educação brasileira: lakehouse, star schema no Warehouse, um modelo semântico Direct Lake versionado em TMDL, um relatório e um Fabric data agent medido antes e depois de o modelo ser preparado para IA. A pergunta que ele responde: quais escolas entregam mais aprendizado do que o contexto socioeconômico delas prevê?
-
----
-
 ### Trabalho para clientes
 
 Relatórios públicos de Power BI feitos para o [Todos Pela Educação](https://todospelaeducacao.org.br), uma das principais organizações de política educacional do Brasil. Clique para abrir ao vivo.
@@ -83,6 +56,54 @@ Trabalhos de engenharia com dados confidenciais, descritos no [portfólio](https
 - **Governo do Estado do Rio Grande do Sul:** uma camada semântica independente de ferramenta, com 121 definições de indicadores governadas e compartilhadas por 11 secretarias.
 - **NEES, Universidade Federal de Alagoas:** relatórios de políticas educacionais nacionais sobre mais de 190 milhões de registros de frequência no Redshift, com RLS e deployment pipelines de dev para produção.
 - **Homer, proptech brasileira:** primeiro profissional de dados e depois líder do time; construí o primeiro lakehouse da empresa em Azure Databricks.
+
+---
+
+### Em construção
+
+**[Observatório de Escolas](https://github.com/gmcosta94/observatorio-escolas/blob/dev/README.pt-BR.md).** Um projeto de ponta a ponta no Microsoft Fabric com dados públicos da educação brasileira: lakehouse, star schema no Warehouse, um modelo semântico Direct Lake versionado em TMDL, um relatório e um Fabric data agent medido antes e depois de o modelo ser preparado para IA. A pergunta que ele responde: quais escolas entregam mais aprendizado do que o contexto socioeconômico delas prevê?
+
+---
+
+### Ferramentas que faço para mim
+
+Apps que uso em casa, sem cliente e sem prazo. Seguem as mesmas regras do trabalho: uma definição por número, valores derivados em vez de digitados e telas desenhadas a partir da pergunta que respondem. As versões públicas usam dados inventados.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gmcosta94/hub-financeiro-public/blob/main/README.pt-BR.md">
+        <img src="https://raw.githubusercontent.com/gmcosta94/hub-financeiro-public/main/docs/imagens/paineis-computador.png" alt="Painéis do Galeão: patrimônio, metas e orçado versus realizado">
+      </a>
+      <br><b><a href="https://github.com/gmcosta94/hub-financeiro-public/blob/main/README.pt-BR.md">Galeão, finanças da casa</a></b>
+      <br>Substituiu duas planilhas de longa data: orçado vs. realizado, metas de poupança projetadas com o CDI e uma carteira de investimentos com TIR. As regras vivem em 31 tabelas e mais de 80 funções no Postgres, e o histórico só foi carregado quando cada total mensal bateu com a planilha.
+      <br><sub>Postgres · Supabase · React · TypeScript · dados abertos do Banco Central</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gmcosta94/hub-produtividade-public/blob/main/README.pt-BR.md">
+        <img src="https://raw.githubusercontent.com/gmcosta94/hub-produtividade-public/main/docs/imagens/hoje-computador.png" alt="Tela Hoje do Munin: a coisa única, os blocos de tempo e os hábitos">
+      </a>
+      <br><b><a href="https://github.com/gmcosta94/hub-produtividade-public/blob/main/README.pt-BR.md">Munin, planejamento e hábitos</a></b>
+      <br>Guarda o mapa inteiro, mas limita o que pode estar em jogo ao mesmo tempo: passou do limite, o banco recusa ou avisa. O assistente, Huginn, lê tudo e só propõe: nada muda até eu aceitar, e todo número que ele cita na revisão semanal é conferido contra os dados.
+      <br><sub>Postgres · Supabase · React · API do Claude · Deno</sub>
+    </td>
+  </tr>
+</table>
+
+Os dois são o argumento do modelo semântico em escala doméstica: a regra é escrita uma vez, no banco, e todas as telas a leem de lá. No Munin, o assistente de IA lê as mesmas views.
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="https://github.com/gmcosta94/blotts-public/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/gmcosta94/blotts-public/main/docs/imagens/estante.png" alt="Estante do Blotts: cada livro é uma lombada desenhada a partir dos dados"></a>
+    </td>
+    <td valign="top">
+      <b>Side quest: <a href="https://github.com/gmcosta94/blotts-public/blob/main/README.pt-BR.md">Blotts</a></b>
+      <br>Um registro de leituras com cara de estante. Cada lombada é desenhada a partir dos dados: a cor é o gênero, a forma é o formato, o letreiro acompanha o autor. É treino para a outra ponta do trabalho: transformar uma tabela comum em algo que dá vontade de abrir.
+      <br><sub>JavaScript puro em um arquivo só · artifact do Claude</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
